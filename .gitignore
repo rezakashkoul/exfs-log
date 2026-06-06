@@ -1,0 +1,9 @@
+checkpoint.bin
+segment_*.bin
+sample*.bin
+extracted*.bin
+expected_file3.bin
+__pycache__/
+*.pyc
+*.tgz
+.DS_Store
